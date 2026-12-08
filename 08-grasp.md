@@ -1337,4 +1337,9 @@ Untuk menguji pemahaman mahasiswa, berikan beberapa pertanyaan berikut:
 4. Dalam sistem e-commerce, apakah `Order` sebaiknya langsung berkomunikasi dengan database? Jelaskan menggunakan konsep _Low Coupling_, _Pure Fabrication_, dan _Indirection_.
 
 ---
+## Studi kasus
+
+1. [Sistem Booking Servis Motor menggunakan PHP Laravel](08-grasp-studi-kasus-1.md)
+
+---
 ---

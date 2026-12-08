@@ -1029,25 +1029,79 @@ Berikut beberapa kesalahan yang sering dilakukan programmer:
 **Catatan penting:** SOLID bukan aturan mutlak yang harus diterapkan secara mekanis. Prinsip ini merupakan pedoman desain untuk membantu menentukan struktur perangkat lunak yang tepat sesuai kebutuhan.
 
 ---
-# **10. Kesimpulan**
+# 10. Kesimpulan
 
 SOLID merupakan lima prinsip penting dalam desain perangkat lunak berbasis OOP.
 
 Kelima prinsip tersebut saling melengkapi:
-
 1. **SRP:** Setiap kelas memiliki satu tanggung jawab utama.
-    
 2. **OCP:** Sistem dapat dikembangkan tanpa harus terus mengubah kode yang sudah ada.
-    
 3. **LSP:** Objek turunan harus dapat menggantikan objek induknya dengan benar.
-    
 4. **ISP:** Kelas tidak boleh dipaksa bergantung pada metode yang tidak dibutuhkan.
-    
 5. **DIP:** Modul tingkat tinggi dan rendah harus bergantung pada abstraksi.
-    
 
 Dengan menerapkan SOLID secara tepat, programmer dapat menghasilkan perangkat lunak yang lebih modular, fleksibel, mudah diuji, dan mudah dipelihara.
 
+---
+---
+# 11. Perbandingan Prinsip GRASP dan SOLID
+
+GRASP dan SOLID sama-sama digunakan untuk menghasilkan desain perangkat lunak berorientasi objek yang baik. Namun, keduanya memiliki fokus penerapan yang berbeda.
+
+## 1. Perbandingan Utama
+
+| Aspek            | GRASP                                                              | SOLID                                                                    |
+| ---------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| Fokus utama      | Pembagian tanggung jawab kepada class dan objek                    | Kualitas desain class dan hubungan antar-class                           |
+| Tujuan           | Menentukan class yang tepat untuk menjalankan suatu tanggung jawab | Menghasilkan struktur kode yang fleksibel, modular, dan mudah dipelihara |
+| Pertanyaan utama | Siapa yang seharusnya bertanggung jawab melakukan pekerjaan ini?   | Bagaimana class sebaiknya dirancang agar mudah dikembangkan?             |
+| Ruang lingkup    | Distribusi tanggung jawab dan interaksi antar-objek                | Struktur class, abstraksi, pewarisan, dan dependensi                     |
+| Jumlah prinsip   | 9 prinsip                                                          | 5 prinsip                                                                |
+| Hasil penerapan  | Pembagian tanggung jawab yang tepat dan seimbang                   | Kode yang mudah dikembangkan, diuji, dan dipelihara                      |
+
+---
+## 2. Hubungan antara Prinsip GRASP dan SOLID
+
+Beberapa prinsip GRASP memiliki keterkaitan dengan prinsip SOLID.
+
+|GRASP|SOLID|Keterkaitan|
+|---|---|---|
+|Information Expert|SRP|Mendorong pemberian tanggung jawab berdasarkan informasi yang dimiliki class.|
+|Creator|SRP|Membantu menentukan tanggung jawab pembuatan objek.|
+|Controller|SRP|Memisahkan penanganan permintaan sistem dari tanggung jawab lainnya.|
+|Low Coupling|DIP|Mengurangi ketergantungan antar-class.|
+|High Cohesion|SRP|Mendorong class memiliki tanggung jawab yang terfokus.|
+|Polymorphism|OCP dan LSP|Memungkinkan variasi perilaku dan penggunaan objek pengganti.|
+|Pure Fabrication|SRP dan DIP|Membantu memisahkan tanggung jawab dan mengelola dependensi.|
+|Indirection|DIP|Mengurangi ketergantungan langsung melalui perantara.|
+|Protected Variations|OCP dan DIP|Melindungi sistem dari dampak perubahan melalui abstraksi.|
+
+_Catatan: Keterkaitan tersebut bersifat konseptual, bukan kesamaan atau hubungan satu banding satu._
+
+---
+## 3. Contoh Perbedaan Penerapan
+
+Pada sistem booking servis motor:
+
+| Permasalahan                       | Pendekatan GRASP                                                                                    | Pendekatan SOLID                                                                                                       |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Menghitung biaya booking           | Menentukan class Booking sebagai Information Expert karena memiliki informasi layanan yang dipilih. | Menerapkan SRP agar perhitungan biaya memiliki tanggung jawab yang jelas.                                              |
+| Memproses pembayaran               | Menentukan class yang bertanggung jawab menangani proses pembayaran.                                | Menerapkan DIP agar BookingService bergantung pada interface PaymentProcessor, bukan implementasi pembayaran tertentu. |
+| Mengirim notifikasi                | Menggunakan Pure Fabrication dengan membuat NotificationService.                                    | Menerapkan SRP agar pengiriman notifikasi terpisah dari pengelolaan booking.                                           |
+| Menambahkan metode pembayaran baru | Menggunakan Polymorphism untuk menyediakan variasi perilaku pembayaran.                             | Menerapkan OCP agar metode pembayaran baru dapat ditambahkan tanpa mengubah kode utama.                                |
+
+---
+## 4. Kesimpulan Perbandingan
+
+Prinsip SOLID menjawab pertanyaan tentang "Siapa yang melakukan?"
+- Berfokus pada penentuan dan pembagian tanggung jawab setiap class.
+
+Prinsip GRASP menjawab pertanyaan tentang "Bagaimana merancangnya?"
+- Berfokus pada kualitas struktur class agar mudah dikembangkan dan dipelihara.
+
+**Keduanya saling melengkapi.** GRASP membantu menentukan pembagian tanggung jawab objek, sedangkan SOLID membantu memastikan desain class dan hubungan antar-class memiliki kualitas yang baik.
+
+---
 ---
 # 🎓Diskusi & Tugas
 
@@ -1084,6 +1138,10 @@ Tugas mahasiswa:
 4. Buat UML Class Diagram berdasarkan rancangan yang telah dibuat.
 5. Implementasikan rancangan tersebut menggunakan Java.
 6. Jelaskan bagaimana setiap prinsip SOLID diterapkan dalam implementasi.
+
+## C. Studi Kasus: PHP - Laravel
+
+1. [Sistem Booking Layanan Servis Motor](09-solid-studi-kasus-1.md)
 
 ---
 ---
