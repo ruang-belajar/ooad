@@ -103,7 +103,7 @@ Event [Guard] / Action
 | **Keterangan** | Event adalah kejadian yang memicu perubahan status objek.<br>Event bisa ditulis berupa string bebas, tidak harus berupa nama fungsi. | kondisi atau persyaratan yang harus terpenuhi agar suatu transisi dapat dilakukan. (opsional) | aktivitas yang dijalankan ketika transisi atau perubahan status terjadi. (opsional)                             |
 | **Contoh**     | - Tombol Daftar diklik.<br>- Pembayaran berhasil.<br>- Dokumen diverifikasi.<br>- Pesanan dibatalkan.                                | - belum ada pembayaran<br>- belum lunas<br>- dokumen tidak valid<br>- Pesanan sudah selesai   | - Mengirim notifikasi.<br>- Menyimpan data.<br>- Mengirim email konfirmasi.<br>- Memperbarui status pembayaran. |
 
-![](files/Pasted%20image%2020261118180421.png)
+![](files/07-smd-7.png)
 > 🧑‍🏫 Jika kita mengkomunikasikan State Machine Diagram pada level konseptual, gunakan string bebas sebagai *event*, tanpa perlu menyertakan *guard* dan *action*.
 
 

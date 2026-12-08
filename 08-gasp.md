@@ -954,7 +954,7 @@ Variasi implementasi metode pembayaran dilindungi oleh interface `MetodePembayar
 
 Berdasarkan penerapan sembilan pola GRASP di atas, berikut rancangan hubungan antar-class.
 
-![](files/Pasted%20image%2020261208052413.png)
+![](files/08-grasp-1.png)
 
 ## Implementasi Source Code Lengkap
 
