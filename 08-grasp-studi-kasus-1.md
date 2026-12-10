@@ -96,6 +96,8 @@ Struktur tersebut memisahkan class berdasarkan tanggung jawabnya.
 
 # **4. Membuat Project Laravel**
 
+> Pastikan *php* dan *composer* sudah terpasang di komputer
+
 Jalankan perintah berikut di terminal:
 
 ```
