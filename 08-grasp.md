@@ -1339,7 +1339,8 @@ Untuk menguji pemahaman mahasiswa, berikan beberapa pertanyaan berikut:
 ---
 ## Studi kasus
 
-1. [Sistem Booking Servis Motor menggunakan PHP Laravel](08-grasp-studi-kasus-1.md)
+1. [Sistem Booking Servis Motor menggunakan PHP Laravel (implementasi GRASP)](08-grasp-studi-kasus-1.md)
+2. [Sistem Booking Servis Motor menggunakan PHP Laravel (tanpa GRASP)](08-grasp-studi-kasus-2-tanpa.md)
 
 ---
 ---
